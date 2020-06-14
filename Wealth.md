@@ -14,7 +14,7 @@
 
 • [**Loans**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Apply for a loan.*
 
-• [**Crime**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Mug somebody, or rob a bank for some big scores.*
+• [**Crime**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Mug somebody, or pull a heist for a big score.*
 
 • [**Hooker**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Head to the casino and place some bets.*
 
