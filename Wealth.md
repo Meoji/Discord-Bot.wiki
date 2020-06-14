@@ -37,3 +37,7 @@
 **`!request (User) $3.99 buy me a coffee?`**
 
 **`!lend (User) $250 3h i want this back in 3 hours.`**
+
+
+
+© 2020 Meoji, Inc.
