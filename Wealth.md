@@ -23,9 +23,3 @@
 ---
 
 *You can also request and gift money between each other.*
-
----
-
-
-
-*Purchase assets, properties, and big multinational companies*
