@@ -17,6 +17,9 @@
 • [**Hooker**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Head to the casino and place some bets.**
 *(This can be very dangerous, and you may find yourself in bad places. If not done correctly, you could end up with nasty diseases).*
 
+• [**Social Media**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Workout pays off, right?**
+
+
 
 *You can also request and gift money between each other.*
 
