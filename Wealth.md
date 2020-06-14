@@ -4,6 +4,8 @@
 
 # Earning Money
 
+*Money is one of the four biggest factors, so by any means necessary earn as much money as you can, and invest appropriately.*
+
 • [**Chores**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Complete tasks/chores.*
 
 • [**Working**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) *- Work at minimum wage.*
