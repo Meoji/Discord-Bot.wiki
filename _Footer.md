@@ -1,1 +1,1 @@
-Meoji
+© 2020 Meoji, Inc.
