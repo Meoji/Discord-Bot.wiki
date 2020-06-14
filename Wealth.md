@@ -19,3 +19,17 @@
 ---
 
 *You can also request and gift money between each other.*
+
+# Usage
+
+**`!give (User) $5`**
+
+**`!request (User) $3.99`**
+
+**`!request $3.99`**
+
+*You can also add comments.*
+
+# Comments
+
+**`!request (User) $3.99 buy me a coffee?`**
