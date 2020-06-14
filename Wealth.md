@@ -6,7 +6,7 @@
 
 You can earn money using the following methods;
 
-* **Working - **
+• [**Working**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) lol
 
 ---
 
