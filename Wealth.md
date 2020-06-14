@@ -14,8 +14,6 @@
 • [**Social Media**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Workout pays off, right?**
 
 • [**Loans**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Apply for a loan.**
-*(Your bank may refuse your loan if you have previous convictions, or a bad credit score).*
-
 
 • [**Crime**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Mug somebody, or rob a bank for some big scores.**
 *(This has repercussions, and if caught can make it difficult to obtain employment).*
