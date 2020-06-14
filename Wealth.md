@@ -1,7 +1,3 @@
-# 💰 Wealth 💰
-
----
-
 # Earning Money
 
 *Money is one of the four biggest factors, so by any means necessary earn as much money as you can, and invest appropriately.*
