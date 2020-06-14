@@ -18,11 +18,13 @@
 
 ---
 
-*You can also request and gift money between each other.*
+*You can also request, gift and lend money between each other.*
 
 # Usage
 
-**`!give (User) $5`**
+**`!give (User) $100`**
+
+**`!lend (User) $5 30m`**
 
 **`!request (User) $3.99`**
 
@@ -33,3 +35,5 @@
 # Comments
 
 **`!request (User) $3.99 buy me a coffee?`**
+
+**`!lend (User) $250 3h i want this back in 3 hours.`**
