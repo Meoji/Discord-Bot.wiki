@@ -6,7 +6,7 @@
 
 You can earn money using the following methods;
 
-• [**Working**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) lol
+• [**Working**](https://github.com/60xpwn/Meoji-Bot/wiki/Verification) **- Find a job of your preferred profession and start working from minimum wage.**
 
 ---
 
